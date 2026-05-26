@@ -1,0 +1,12 @@
+S1	sample0
+S2	sample1
+S3	sample1
+S4	sample1
+S5	sample1
+S6	sample2
+S7	sample2
+S8	sample2
+S9	sample3
+S10	sample3
+S11	sample3
+S12	sample0
